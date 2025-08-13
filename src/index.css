@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.btn{ @apply px-3 py-1.5 rounded border bg-white hover:bg-slate-50 text-sm shadow-sm; }
+.btn.danger{ @apply bg-rose-50 border-rose-200 hover:bg-rose-100 text-rose-700; }
+.input{ @apply px-2 py-1 rounded border text-sm bg-white; }
